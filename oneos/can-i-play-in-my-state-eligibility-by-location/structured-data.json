@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "description": "Can you play Elevyn in your state? Players must be 21 or older and physically located in an eligible U.S. jurisdiction. See how location checks work.",
+      "headline": "Can I play Elevyn in my state?",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PlayElevyn"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People who are at least 21 years old and physically located in an eligible U.S. jurisdiction."
+          },
+          "name": "Who can play Elevyn?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elevyn's FAQ says the current restricted-location list is on its Eligibility page."
+          },
+          "name": "Where is the list of restricted locations?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. No purchase is necessary. Free methods of obtaining Sweeps Coins are described in the Sweepstakes Rules."
+          },
+          "name": "Do I have to buy something to take part?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A purchase does not increase the chances of winning."
+          },
+          "name": "Does buying Gold Coins improve my chances of winning?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eligible Sweeps Coins may be redeemed only after required play-through and successful identity, age and location verification, and subject to the Sweepstakes Rules."
+          },
+          "name": "Can I redeem Sweeps Coins from any state?"
+        }
+      ]
+    }
+  ]
+}
